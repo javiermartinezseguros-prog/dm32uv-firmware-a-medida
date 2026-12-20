@@ -56,9 +56,9 @@ SNAKE   ?= 1
 PACMAN  ?= 1
 TETRIS  ?= 1
 ifneq ($(JUEGOS),1)
-SNAKE   := 0
-PACMAN  := 0
-TETRIS  := 0
+override SNAKE   := 0
+override PACMAN  := 0
+override TETRIS  := 0
 endif
 ifneq ($(M17),1)
 CFLAGS  += -DOPENDMR_SIN_M17
